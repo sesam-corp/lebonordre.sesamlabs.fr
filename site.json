@@ -1,0 +1,8 @@
+{
+  "$comment": "Facts of this product the legal templates (docs/legal/templates) and the site chrome need and the brand pack does not carry; scripts/site/build.ts reads it. draft: true keeps the draft banner on the legal pages (nothing publishes while a placeholder remains). A daily product (spec 81): the texts of docs/legal/templates/daily, French only; admob_publisher_id writes app-ads.txt (spec 47 §7); ads_age is the age under which ads are child-directed.",
+  "min_age": "13",
+  "ads_age": "16",
+  "admob_publisher_id": "pub-6611910139444703",
+  "legal_updated": "30 décembre 2026",
+  "draft": false
+}
